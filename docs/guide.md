@@ -15,12 +15,14 @@
 ### Recommended install: Docker Desktop
 
 - Install Docker Desktop on [Mac](https://docs.docker.com/desktop/setup/install/mac-install/), [Windows](https://docs.docker.com/desktop/setup/install/windows-install/), or [Linux](https://docs.docker.com/desktop/setup/install/linux/).
-- Download the [latest Nitro Porter](https://github.com/prosembler/nitro-porter/releases) & unzip it.
+- Download the [latest Nitro Porter release](https://github.com/prosembler/nitro-porter/releases) & unzip it.
 - Open a terminal window and from the new folder run: `./bin/setup.sh`
 
-The containers may take a moment to build.
+If you'd like to test unreleased features or fixes, use the development version by skipping the download and using `git clone https://github.com/prosembler/nitro-porter.git` instead.
+
+After running the `setup.sh` script the containers will take a moment to build.
 If all goes well, it should **immediately connect you to the shell** in the Docker container (in `/app`).
-The copy of Nitro Porter you downloaded is mounted inside the container. It's the same files.
+The copy of Nitro Porter you downloaded (or cloned) is mounted inside the container. It's the same files.
 
 You must be connected to the Docker container shell to continue below!
 It is safe to re-run `./bin/setup.sh` any time.

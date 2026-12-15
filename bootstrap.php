@@ -1,7 +1,7 @@
 <?php
 
 // Environment.
-const APP_VERSION = '4.1';
+const APP_VERSION = '5.0dev1';
 const ROOT_DIR = __DIR__;
 set_time_limit(0); // Disable PHP time limit.
 ini_set('memory_limit', '256M'); // Override memory limit to be high enough.
